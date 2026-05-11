@@ -6,7 +6,7 @@ export default function loadMenu() {
     content.appendChild(h2);
 
     const menuContainer = document.createElement("div");
-    menuContainer.id = "menu-container";
+    menuContainer.classList.add("menu-container");
     content.appendChild(menuContainer);
 
     const menuItems = [
