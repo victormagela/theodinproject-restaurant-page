@@ -1,1 +1,3 @@
-console.log("Hi!");
+import  loadHome  from "./home.js";
+
+loadHome();
