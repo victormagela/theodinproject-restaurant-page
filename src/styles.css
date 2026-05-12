@@ -13,13 +13,13 @@ header {
     color: #ffff2e;
 }
 
-ul {
+nav ul {
     list-style: none;
     display: flex;
     gap: 1rem;
 }
 
-ul button {
+nav ul button {
     background: transparent;
     border: none;
     color: inherit;
